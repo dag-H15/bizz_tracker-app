@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "724592866992",
+    "project_id": "bizz-tracker-f9474",
+    "storage_bucket": "bizz-tracker-f9474.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:724592866992:android:a43adef0ec27c24ac66d75",
+        "android_client_info": {
+          "package_name": "com.example.bizz_tracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "724592866992-tnh7b2652hc1rfhifrd9q1shm7l90lol.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.bizz_tracker",
+            "certificate_hash": "b12253d277b7ee50e98aff3c525bb1f8f470a465"
+          }
+        },
+        {
+          "client_id": "724592866992-so63i4kh94pqncvnkf5lku0t6f4h11pn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-ZCgqpN7OKPNVewvAaRWgYZPc9xPOPpo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "724592866992-so63i4kh94pqncvnkf5lku0t6f4h11pn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "724592866992-jcualmkv2qugnirjs51mersra0mkggop.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.bizzTracker"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

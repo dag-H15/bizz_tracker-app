@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group>
+        <!-- Track Changes Icon - Concentric circles (target/bullseye design) -->
+        <!-- The background is blue (#2196F3), so foreground shows white circles -->
+        <!-- Outer ring - white circle with hole (creates ring effect) -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M54,14C72.5,14 86,27.5 86,46C86,64.5 72.5,78 54,78C35.5,78 22,64.5 22,46C22,27.5 35.5,14 54,14ZM54,29C41.5,29 33,37.5 33,50C33,62.5 41.5,71 54,71C66.5,71 75,62.5 75,50C75,37.5 66.5,29 54,29Z"/>
+        <!-- Inner white circle -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M54,42C58.5,42 62,45.5 62,50C62,54.5 58.5,58 54,58C49.5,58 46,54.5 46,50C46,45.5 49.5,42 54,42Z"/>
+        <!-- Center dot -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M54,50A4,4 0 1,1 50,50A4,4 0 1,1 54,50Z"/>
+    </group>
+</vector>
+
