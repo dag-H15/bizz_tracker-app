@@ -137,10 +137,6 @@ This project is designed for beginners with:
 - Data syncs automatically when internet is available
 - No backend server required (Firebase handles everything)
 
-## 🤝 Contributing
-
-This is a school project. Feel free to use it as a learning resource!
-
 ## 📄 License
 
 This project is created for educational purposes.
@@ -148,3 +144,4 @@ This project is created for educational purposes.
 ---
 
 **Built with ❤️ for students learning Flutter and Firebase**
+
